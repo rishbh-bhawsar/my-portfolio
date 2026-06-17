@@ -1,188 +1,113 @@
-# Hi 👋, I'm Rishbh Bhawsar
+<div align="center">
 
-## Senior Software Developer | Angular Developer
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=12&text=Rishbh%20Bhawsar&fontSize=42&fontAlignY=40&fontColor=ffffff" width="100%"/>
 
-I am a Software Developer with 4+ years of experience building scalable web applications using Angular, TypeScript, RxJS, NgRx, Angular Material, and REST APIs.
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&text=Rishabh%20Bhawsar&fontSize=45&fontAlignY=40" />
-</p>
+### Software Engineer · Angular, React & Next.js Specialist
+Building scalable, secure, production-grade web applications for **4.5+ years**
 
-- ## 🛠️ Tech Stack
+<a href="https://www.linkedin.com/in/rishbh-bhawsar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:rishbhbhawsar24@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://rishbh-bhawsar-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://github.com/rishbhbhawsar24"><img src="https://img.shields.io/github/followers/rishbhbhawsar24?style=for-the-badge&logo=github&label=Followers&color=181717"/></a>
 
-<h3>🎨 Frontend</h3>
+<img src="https://komarev.com/ghpvc/?username=rishbhbhawsar24&style=for-the-badge&color=2E86C1&label=Profile+Views" />
 
-<p align="left">
-<a href="https://angular.dev/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=angular" alt="Angular"/>
-</a>
+</div>
 
-<a href="https://react.dev/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=react" alt="React"/>
-</a>
+<br/>
 
-<a href="https://nextjs.org/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js"/>
-</a>
+## 👋 About Me
 
-<a href="https://www.typescriptlang.org/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript"/>
-</a>
+I'm a Frontend-leaning Full Stack Engineer based in Indore, India, currently building large-scale platforms at **Ideal IT Techno**. Over the last 4.5+ years I've shipped networking, healthcare, and SaaS products used by **10,000+ active users**, with a focus on:
 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-  <img src="https://skillicons.dev/icons?i=js" alt="JavaScript"/>
-</a>
+- 🏗️ Architecting scalable Angular & React applications with clean, maintainable state management (NgRx, NGXS, Redux Toolkit)
+- 🔐 Designing secure authentication systems — Keycloak SSO and RBAC across multi-app ecosystems
+- ⚡ Building real-time features — chat, live streaming, and notifications with Socket.IO, HLS.js, and Firebase
+- ☁️ Integrating cloud and third-party services — AWS, Google Maps, HERE Maps, OneSignal, and more
 
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
-  <img src="https://skillicons.dev/icons?i=html" alt="HTML"/>
-</a>
+🌱 **Currently exploring:** advanced Next.js patterns and AI-assisted development workflows
+💬 **Ask me about:** Angular architecture, RxJS, authentication/authorization design, or frontend performance
+📫 **Reach me at:** rishbhbhawsar24@gmail.com
 
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
-  <img src="https://skillicons.dev/icons?i=css" alt="CSS"/>
-</a>
+<br/>
 
-<a href="https://getbootstrap.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=bootstrap" alt="Bootstrap"/>
-</a>
+## 🛠️ Tech Stack
 
-<a href="https://tailwindcss.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind"/>
-</a>
+<div align="center">
 
-</p>
+**Frontend**
+<br/>
+<img src="https://skillicons.dev/icons?i=angular,react,nextjs,ts,js,html,css,bootstrap,tailwind"/>
 
----
+**State Management & Reactive Programming**
+<br/>
+<img src="https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white"/>
+<img src="https://img.shields.io/badge/NgRx-BA2BD2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/NGXS-1F88E5?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white"/>
 
-<h3>⚡ State Management & Reactive Programming</h3>
+**Backend**
+<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express"/>
 
-<p align="left">
+**Databases & Cloud**
+<br/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgresql,firebase,aws,docker"/>
 
-<a href="https://rxjs.dev/" target="_blank">
-  <img src="https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white" alt="RxJS"/>
-</a>
+**Tools & Platforms**
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,bitbucket,postman,vscode,slack"/>
 
-<a href="https://ngrx.io/" target="_blank">
-  <img src="https://img.shields.io/badge/NgRx-BA2BD2?style=for-the-badge" alt="NgRx"/>
-</a>
+</div>
 
-<a href="https://redux.js.org/" target="_blank">
-  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux"/>
-</a>
-</a>
+<br/>
 
-</p>
+## 📊 GitHub Stats
 
----
+<div align="center">
 
-<h3>🖥️ Backend</h3>
+<img src="https://github-readme-stats.vercel.app/api?username=rishbhbhawsar24&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=rishbhbhawsar24&theme=tokyonight&hide_border=true" height="165"/>
 
-<p align="left">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishbhbhawsar24&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 
-<a href="https://nodejs.org/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js"/>
-</a>
+</div>
 
-<a href="https://expressjs.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=express" alt="Express.js"/>
-</a>
+<br/>
 
-</p>
+## 💼 Featured Projects
 
----
+### 🔹 [Sohaara](https://sohaara.com/) — Professional Networking & Upskilling Platform
+A networking platform combining job listings, a gig marketplace, learning modules, and entrepreneur-focused tools.
+- Implemented Keycloak SSO, RBAC, and secure session management platform-wide
+- Reduced page load times by **30%**; scaled to **10,000+ registered users**
+- **Tech:** Angular 16 · Angular Material · Bootstrap 5 · Keycloak · Socket.IO · HERE Maps · OneSignal
 
+### 🔹 [MyShyft](https://myshyft.org/) — Healthcare Staffing Marketplace
+Connects medical professionals with healthcare facilities through real-time shift scheduling and location-based discovery.
+- Built calendar management with FullCalendar and Google Maps-based facility search
+- Implemented Firebase-powered notifications, auth, and compliance-tracking dashboards
+- **Tech:** Angular 12 · Firebase · FullCalendar · Google Maps · Bootstrap 4
 
-<h3>🗄️ Database & Cloud</h3>
+### 🔹 [LivelyConnect Admin Dashboard](https://devadmin.livelyconnect.com/) — Enterprise Admin Dashboard
+A modern, server-side rendered admin dashboard for platform operations, analytics, and reporting.
+- Built advanced, reusable data tables with filtering, pagination, and sorting
+- **Tech:** Next.js 14 · React 18 · Redux Toolkit · TanStack Table · Radix UI
 
-<p align="left">
+<br/>
 
-<a href="https://www.mysql.com/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
-       alt="MySQL"
-       width="48"
-       height="48"/>
-</a>
+## 🤝 Let's Connect
 
-<a href="https://www.mongodb.com/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"
-       alt="MongoDB"
-       width="48"
-       height="48"/>
-</a>
+I'm always open to interesting conversations about frontend architecture, collaborating on projects, or new opportunities.
 
-<a href="https://www.postgresql.org/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
-       alt="PostgreSQL"
-       width="48"
-       height="48"/>
-</a>
+<div align="center">
 
-<a href="https://firebase.google.com/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg"
-       alt="Firebase"
-       width="48"
-       height="48"/>
-</a>
+<a href="https://www.linkedin.com/in/rishbh-bhawsar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:rishbhbhawsar24@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://rishbh-bhawsar-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 
-</p>
+<br/><br/>
 
----
+⭐️ Thanks for stopping by — feel free to explore my pinned repositories below!
 
-<h3>🛠️ Tools & Platforms</h3>
-
-<p align="left">
-
-<a href="https://www.docker.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=docker" alt="Docker"/>
-</a>
-
-<a href="https://git-scm.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=git" alt="Git"/>
-</a>
-
-<a href="https://github.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=github" alt="GitHub"/>
-</a>
-
-<a href="https://bitbucket.org/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=bitbucket" alt="Bitbucket"/>
-</a>
-
-<a href="https://www.postman.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=postman" alt="Postman"/>
-</a>
-
-<a href="https://code.visualstudio.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code"/>
-</a>
-
-<a href="https://slack.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=slack" alt="Slack"/>
-</a>
-
-</p>
-
-### 💼 Projects
-
-#### Sohaara
-Real estate platform with Google Maps integration, property listing management, and location-based services.
-
-**Tech Stack:** Angular 16, TypeScript, Angular Material, Google Maps API
-
-#### MyShyft
-Healthcare staffing and shift management platform.
-
-**Tech Stack:** Angular 12, TypeScript, Bootstrap, REST APIs
-
-#### Collab
-Collaboration and networking platform.
-
-**Tech Stack:** Angular, RxJS, Angular Material
-
-### 📫 Contact
-
-Email: rishbhbhawsar24@gmail.com
-
-LinkedIn: https://www.linkedin.com/in/rishbh-bhawsar?utm_source=share_via&utm_content=profile&utm_medium=member_android
-
-GitHub: https://github.com/rishbhbhawsar24
-
-Portfolio: https://rishbh-bhawsar-portfolio.vercel.app/
+</div>
